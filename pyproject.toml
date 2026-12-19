@@ -1,0 +1,52 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "gurupick-mcp"
+version = "1.0.0"
+description = "구루픽(GuruPick) 공시·매크로 리서치 MCP 서버 — SEC 13F 구루 포트폴리오·매매 이동·겹침(Overlap)·예상 평단가, Form 4 내부자 매매, FRESH 13D 행동주의 공시, 매크로 펄스, 컨빅션 스크리닝"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "BAE", url = "https://github.com/baebae-creator" }]
+keywords = [
+  "mcp",
+  "gurupick",
+  "sec",
+  "13f",
+  "form4",
+  "13d",
+  "edgar",
+  "insider",
+  "macro",
+  "investment",
+  "research",
+]
+dependencies = [
+  "mcp>=1.9",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+gurupick-mcp = "gurupick_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/gurupick_mcp"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "src",
+  "tests",
+  "README.md",
+  "LICENSE",
+  ".env.example",
+  "server.json",
+  "docs",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

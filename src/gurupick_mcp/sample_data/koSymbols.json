@@ -1,0 +1,1650 @@
+[
+{
+"s": "NVDA",
+"ko": [
+"엔비디아",
+"엔비디아주가",
+"nvidia"
+],
+"en": "Nvidia",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "AAPL",
+"ko": [
+"애플"
+],
+"en": "Apple",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "MSFT",
+"ko": [
+"마이크로소프트",
+"MS"
+],
+"en": "Microsoft",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "GOOGL",
+"ko": [
+"구글",
+"알파벳"
+],
+"en": "Alphabet",
+"type": "EQUITY",
+"sector": "Communication Services"
+},
+{
+"s": "AMZN",
+"ko": [
+"아마존"
+],
+"en": "Amazon",
+"type": "EQUITY",
+"sector": "Consumer Cyclical"
+},
+{
+"s": "TSLA",
+"ko": [
+"테슬라"
+],
+"en": "Tesla",
+"type": "EQUITY",
+"sector": "Consumer Cyclical"
+},
+{
+"s": "META",
+"ko": [
+"메타",
+"페이스북"
+],
+"en": "Meta Platforms",
+"type": "EQUITY",
+"sector": "Communication Services"
+},
+{
+"s": "AVGO",
+"ko": [
+"브로드컴"
+],
+"en": "Broadcom",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "TSM",
+"ko": [
+"TSMC",
+"타이완반도체",
+"대만반도체"
+],
+"en": "Taiwan Semiconductor",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "BRK-B",
+"ko": [
+"버크셔해서웨이",
+"버크셔"
+],
+"en": "Berkshire Hathaway",
+"type": "EQUITY",
+"sector": "Financial Services"
+},
+{
+"s": "JPM",
+"ko": [
+"JP모건",
+"제이피모건"
+],
+"en": "JPMorgan Chase",
+"type": "EQUITY",
+"sector": "Financial Services"
+},
+{
+"s": "V",
+"ko": [
+"비자"
+],
+"en": "Visa",
+"type": "EQUITY",
+"sector": "Financial Services"
+},
+{
+"s": "MA",
+"ko": [
+"마스터카드"
+],
+"en": "Mastercard",
+"type": "EQUITY",
+"sector": "Financial Services"
+},
+{
+"s": "WMT",
+"ko": [
+"월마트"
+],
+"en": "Walmart",
+"type": "EQUITY",
+"sector": "Consumer Defensive"
+},
+{
+"s": "LLY",
+"ko": [
+"일라이릴리",
+"릴리"
+],
+"en": "Eli Lilly",
+"type": "EQUITY",
+"sector": "Healthcare"
+},
+{
+"s": "ORCL",
+"ko": [
+"오라클"
+],
+"en": "Oracle",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "NFLX",
+"ko": [
+"넷플릭스"
+],
+"en": "Netflix",
+"type": "EQUITY",
+"sector": "Communication Services"
+},
+{
+"s": "AMD",
+"ko": [
+"에이엠디",
+"amd"
+],
+"en": "Advanced Micro Devices",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "INTC",
+"ko": [
+"인텔"
+],
+"en": "Intel",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "MU",
+"ko": [
+"마이크론"
+],
+"en": "Micron Technology",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "PLTR",
+"ko": [
+"팔란티어"
+],
+"en": "Palantir",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "MSTR",
+"ko": [
+"마이크로스트래티지",
+"스트래티지",
+"마이크로스트러티지"
+],
+"en": "Strategy",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "COIN",
+"ko": [
+"코인베이스"
+],
+"en": "Coinbase",
+"type": "EQUITY",
+"sector": "Financial Services"
+},
+{
+"s": "IONQ",
+"ko": [
+"아이온큐"
+],
+"en": "IonQ",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "SMCI",
+"ko": [
+"슈퍼마이크로"
+],
+"en": "Super Micro Computer",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "ARM",
+"ko": [
+"암",
+"에이알엠"
+],
+"en": "Arm Holdings",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "ASML",
+"ko": [
+"에이에스엠엘"
+],
+"en": "ASML",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "QCOM",
+"ko": [
+"퀄컴"
+],
+"en": "Qualcomm",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "TXN",
+"ko": [
+"텍사스인스트루먼트"
+],
+"en": "Texas Instruments",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "ADBE",
+"ko": [
+"어도비"
+],
+"en": "Adobe",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "CRM",
+"ko": [
+"세일즈포스"
+],
+"en": "Salesforce",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "DIS",
+"ko": [
+"디즈니"
+],
+"en": "Walt Disney",
+"type": "EQUITY",
+"sector": "Communication Services"
+},
+{
+"s": "KO",
+"ko": [
+"코카콜라"
+],
+"en": "Coca-Cola",
+"type": "EQUITY",
+"sector": "Consumer Defensive"
+},
+{
+"s": "PEP",
+"ko": [
+"펩시",
+"펩시코"
+],
+"en": "PepsiCo",
+"type": "EQUITY",
+"sector": "Consumer Defensive"
+},
+{
+"s": "MCD",
+"ko": [
+"맥도날드"
+],
+"en": "McDonald's",
+"type": "EQUITY",
+"sector": "Consumer Cyclical"
+},
+{
+"s": "NKE",
+"ko": [
+"나이키"
+],
+"en": "Nike",
+"type": "EQUITY",
+"sector": "Consumer Cyclical"
+},
+{
+"s": "SBUX",
+"ko": [
+"스타벅스"
+],
+"en": "Starbucks",
+"type": "EQUITY",
+"sector": "Consumer Cyclical"
+},
+{
+"s": "BA",
+"ko": [
+"보잉"
+],
+"en": "Boeing",
+"type": "EQUITY",
+"sector": "Industrials"
+},
+{
+"s": "CAT",
+"ko": [
+"캐터필러"
+],
+"en": "Caterpillar",
+"type": "EQUITY",
+"sector": "Industrials"
+},
+{
+"s": "GE",
+"ko": [
+"제너럴일렉트릭"
+],
+"en": "GE Aerospace",
+"type": "EQUITY",
+"sector": "Industrials"
+},
+{
+"s": "F",
+"ko": [
+"포드"
+],
+"en": "Ford",
+"type": "EQUITY",
+"sector": "Consumer Cyclical"
+},
+{
+"s": "GM",
+"ko": [
+"제너럴모터스",
+"지엠"
+],
+"en": "General Motors",
+"type": "EQUITY",
+"sector": "Consumer Cyclical"
+},
+{
+"s": "XOM",
+"ko": [
+"엑슨모빌"
+],
+"en": "Exxon Mobil",
+"type": "EQUITY",
+"sector": "Energy"
+},
+{
+"s": "CVX",
+"ko": [
+"셰브런",
+"쉐브론"
+],
+"en": "Chevron",
+"type": "EQUITY",
+"sector": "Energy"
+},
+{
+"s": "OXY",
+"ko": [
+"옥시덴탈"
+],
+"en": "Occidental Petroleum",
+"type": "EQUITY",
+"sector": "Energy"
+},
+{
+"s": "UNH",
+"ko": [
+"유나이티드헬스"
+],
+"en": "UnitedHealth",
+"type": "EQUITY",
+"sector": "Healthcare"
+},
+{
+"s": "JNJ",
+"ko": [
+"존슨앤존슨"
+],
+"en": "Johnson & Johnson",
+"type": "EQUITY",
+"sector": "Healthcare"
+},
+{
+"s": "PFE",
+"ko": [
+"화이자"
+],
+"en": "Pfizer",
+"type": "EQUITY",
+"sector": "Healthcare"
+},
+{
+"s": "MRK",
+"ko": [
+"머크"
+],
+"en": "Merck",
+"type": "EQUITY",
+"sector": "Healthcare"
+},
+{
+"s": "ABBV",
+"ko": [
+"애브비"
+],
+"en": "AbbVie",
+"type": "EQUITY",
+"sector": "Healthcare"
+},
+{
+"s": "T",
+"ko": [
+"에이티엔티",
+"at&t"
+],
+"en": "AT&T",
+"type": "EQUITY",
+"sector": "Communication Services"
+},
+{
+"s": "VZ",
+"ko": [
+"버라이즌"
+],
+"en": "Verizon",
+"type": "EQUITY",
+"sector": "Communication Services"
+},
+{
+"s": "TMUS",
+"ko": [
+"티모바일"
+],
+"en": "T-Mobile",
+"type": "EQUITY",
+"sector": "Communication Services"
+},
+{
+"s": "UBER",
+"ko": [
+"우버"
+],
+"en": "Uber",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "ABNB",
+"ko": [
+"에어비앤비"
+],
+"en": "Airbnb",
+"type": "EQUITY",
+"sector": "Consumer Cyclical"
+},
+{
+"s": "SHOP",
+"ko": [
+"쇼피파이"
+],
+"en": "Shopify",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "PYPL",
+"ko": [
+"페이팔"
+],
+"en": "PayPal",
+"type": "EQUITY",
+"sector": "Financial Services"
+},
+{
+"s": "HOOD",
+"ko": [
+"로빈후드"
+],
+"en": "Robinhood",
+"type": "EQUITY",
+"sector": "Financial Services"
+},
+{
+"s": "SOFI",
+"ko": [
+"소파이"
+],
+"en": "SoFi",
+"type": "EQUITY",
+"sector": "Financial Services"
+},
+{
+"s": "RIVN",
+"ko": [
+"리비안"
+],
+"en": "Rivian",
+"type": "EQUITY",
+"sector": "Consumer Cyclical"
+},
+{
+"s": "LCID",
+"ko": [
+"루시드"
+],
+"en": "Lucid",
+"type": "EQUITY",
+"sector": "Consumer Cyclical"
+},
+{
+"s": "NIO",
+"ko": [
+"니오"
+],
+"en": "NIO",
+"type": "EQUITY",
+"sector": "Consumer Cyclical"
+},
+{
+"s": "BABA",
+"ko": [
+"알리바바"
+],
+"en": "Alibaba",
+"type": "EQUITY",
+"sector": "Consumer Cyclical"
+},
+{
+"s": "JD",
+"ko": [
+"징둥"
+],
+"en": "JD.com",
+"type": "EQUITY",
+"sector": "Consumer Cyclical"
+},
+{
+"s": "PDD",
+"ko": [
+"핀둬둬",
+"테무"
+],
+"en": "PDD Holdings",
+"type": "EQUITY",
+"sector": "Consumer Cyclical"
+},
+{
+"s": "SONY",
+"ko": [
+"소니"
+],
+"en": "Sony",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "TM",
+"ko": [
+"토요타",
+"도요타"
+],
+"en": "Toyota",
+"type": "EQUITY",
+"sector": "Consumer Cyclical"
+},
+{
+"s": "SNOW",
+"ko": [
+"스노우플레이크"
+],
+"en": "Snowflake",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "CRWD",
+"ko": [
+"크라우드스트라이크"
+],
+"en": "CrowdStrike",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "DDOG",
+"ko": [
+"데이터독"
+],
+"en": "Datadog",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "NET",
+"ko": [
+"클라우드플레어"
+],
+"en": "Cloudflare",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "SNPS",
+"ko": [
+"시놉시스"
+],
+"en": "Synopsys",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "LRCX",
+"ko": [
+"램리서치"
+],
+"en": "Lam Research",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "AMAT",
+"ko": [
+"어플라이드머티리얼즈"
+],
+"en": "Applied Materials",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "KLAC",
+"ko": [
+"케이엘에이"
+],
+"en": "KLA",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "MRVL",
+"ko": [
+"마벨"
+],
+"en": "Marvell",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "WDC",
+"ko": [
+"웨스턴디지털"
+],
+"en": "Western Digital",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "STX",
+"ko": [
+"시게이트"
+],
+"en": "Seagate",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "DELL",
+"ko": [
+"델"
+],
+"en": "Dell",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "ANET",
+"ko": [
+"아리스타"
+],
+"en": "Arista Networks",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "CSCO",
+"ko": [
+"시스코"
+],
+"en": "Cisco",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "IBM",
+"ko": [
+"아이비엠"
+],
+"en": "IBM",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "NOW",
+"ko": [
+"서비스나우"
+],
+"en": "ServiceNow",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "INTU",
+"ko": [
+"인튜이트"
+],
+"en": "Intuit",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "PANW",
+"ko": [
+"팔로알토"
+],
+"en": "Palo Alto Networks",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "MDB",
+"ko": [
+"몽고db"
+],
+"en": "MongoDB",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "GILD",
+"ko": [
+"길리어드"
+],
+"en": "Gilead Sciences",
+"type": "EQUITY",
+"sector": "Healthcare"
+},
+{
+"s": "AMGN",
+"ko": [
+"암젠"
+],
+"en": "Amgen",
+"type": "EQUITY",
+"sector": "Healthcare"
+},
+{
+"s": "REGN",
+"ko": [
+"리제너론"
+],
+"en": "Regeneron",
+"type": "EQUITY",
+"sector": "Healthcare"
+},
+{
+"s": "VRTX",
+"ko": [
+"버텍스"
+],
+"en": "Vertex Pharmaceuticals",
+"type": "EQUITY",
+"sector": "Healthcare"
+},
+{
+"s": "MRNA",
+"ko": [
+"모더나"
+],
+"en": "Moderna",
+"type": "EQUITY",
+"sector": "Healthcare"
+},
+{
+"s": "NVO",
+"ko": [
+"노보노디스크"
+],
+"en": "Novo Nordisk",
+"type": "EQUITY",
+"sector": "Healthcare"
+},
+{
+"s": "AZN",
+"ko": [
+"아스트라제네카"
+],
+"en": "AstraZeneca",
+"type": "EQUITY",
+"sector": "Healthcare"
+},
+{
+"s": "RACE",
+"ko": [
+"페라리"
+],
+"en": "Ferrari",
+"type": "EQUITY",
+"sector": "Consumer Cyclical"
+},
+{
+"s": "SPY",
+"ko": [
+"에스앤피500",
+"s&p500",
+"sp500"
+],
+"en": "SPDR S&P 500 ETF",
+"type": "ETF",
+"sector": "Index / ETF"
+},
+{
+"s": "QQQ",
+"ko": [
+"나스닥100",
+"큐큐큐"
+],
+"en": "Invesco QQQ",
+"type": "ETF",
+"sector": "Index / ETF"
+},
+{
+"s": "VOO",
+"ko": [
+"뱅가드s&p500"
+],
+"en": "Vanguard S&P 500 ETF",
+"type": "ETF",
+"sector": "Index / ETF"
+},
+{
+"s": "SCHD",
+"ko": [
+"배당주etf"
+],
+"en": "Schwab US Dividend Equity ETF",
+"type": "ETF",
+"sector": "Index / ETF"
+},
+{
+"s": "SOXL",
+"ko": [
+"반도체3배"
+],
+"en": "Direxion Semiconductor Bull 3X",
+"type": "ETF",
+"sector": "Index / ETF"
+},
+{
+"s": "TQQQ",
+"ko": [
+"나스닥3배"
+],
+"en": "ProShares UltraPro QQQ",
+"type": "ETF",
+"sector": "Index / ETF"
+},
+{
+"s": "^KS11",
+"ko": [
+"코스피",
+"kospi"
+],
+"en": "KOSPI",
+"type": "INDEX",
+"sector": "Index / ETF"
+},
+{
+"s": "^KQ11",
+"ko": [
+"코스닥",
+"kosdaq"
+],
+"en": "KOSDAQ",
+"type": "INDEX",
+"sector": "Index / ETF"
+},
+{
+"s": "^GSPC",
+"ko": [
+"s&p500지수",
+"미국s&p500"
+],
+"en": "S&P 500",
+"type": "INDEX",
+"sector": "Index / ETF"
+},
+{
+"s": "^IXIC",
+"ko": [
+"나스닥지수"
+],
+"en": "NASDAQ Composite",
+"type": "INDEX",
+"sector": "Index / ETF"
+},
+{
+"s": "^DJI",
+"ko": [
+"다우지수",
+"다우존스"
+],
+"en": "Dow Jones",
+"type": "INDEX",
+"sector": "Index / ETF"
+},
+{
+"s": "005930.KS",
+"ko": [
+"삼성전자",
+"삼성"
+],
+"en": "Samsung Electronics",
+"type": "EQUITY",
+"sector": "Semiconductors"
+},
+{
+"s": "000660.KS",
+"ko": [
+"sk하이닉스",
+"하이닉스"
+],
+"en": "SK Hynix",
+"type": "EQUITY",
+"sector": "Semiconductors"
+},
+{
+"s": "373220.KS",
+"ko": [
+"lg에너지솔루션",
+"엘지에너지솔루션"
+],
+"en": "LG Energy Solution",
+"type": "EQUITY",
+"sector": "Industrials"
+},
+{
+"s": "207940.KS",
+"ko": [
+"삼성바이오로직스"
+],
+"en": "Samsung Biologics",
+"type": "EQUITY",
+"sector": "Healthcare"
+},
+{
+"s": "005380.KS",
+"ko": [
+"현대차",
+"현대자동차"
+],
+"en": "Hyundai Motor",
+"type": "EQUITY",
+"sector": "Consumer Cyclical"
+},
+{
+"s": "000270.KS",
+"ko": [
+"기아",
+"기아차"
+],
+"en": "Kia",
+"type": "EQUITY",
+"sector": "Consumer Cyclical"
+},
+{
+"s": "068270.KS",
+"ko": [
+"셀트리온"
+],
+"en": "Celltrion",
+"type": "EQUITY",
+"sector": "Healthcare"
+},
+{
+"s": "035420.KS",
+"ko": [
+"네이버",
+"naver"
+],
+"en": "NAVER",
+"type": "EQUITY",
+"sector": "Communication Services"
+},
+{
+"s": "035720.KS",
+"ko": [
+"카카오",
+"kakao"
+],
+"en": "Kakao",
+"type": "EQUITY",
+"sector": "Communication Services"
+},
+{
+"s": "051910.KS",
+"ko": [
+"lg화학",
+"엘지화학"
+],
+"en": "LG Chem",
+"type": "EQUITY",
+"sector": "Basic Materials"
+},
+{
+"s": "006400.KS",
+"ko": [
+"삼성sdi",
+"삼성에스디아이"
+],
+"en": "Samsung SDI",
+"type": "EQUITY",
+"sector": "Industrials"
+},
+{
+"s": "105560.KS",
+"ko": [
+"kb금융",
+"국민은행"
+],
+"en": "KB Financial",
+"type": "EQUITY",
+"sector": "Financial Services"
+},
+{
+"s": "055550.KS",
+"ko": [
+"신한지주",
+"신한은행"
+],
+"en": "Shinhan Financial",
+"type": "EQUITY",
+"sector": "Financial Services"
+},
+{
+"s": "086790.KS",
+"ko": [
+"하나금융지주",
+"하나은행"
+],
+"en": "Hana Financial",
+"type": "EQUITY",
+"sector": "Financial Services"
+},
+{
+"s": "316140.KS",
+"ko": [
+"우리금융지주",
+"우리은행"
+],
+"en": "Woori Financial",
+"type": "EQUITY",
+"sector": "Financial Services"
+},
+{
+"s": "015760.KS",
+"ko": [
+"한국전력",
+"한전"
+],
+"en": "KEPCO",
+"type": "EQUITY",
+"sector": "Utilities"
+},
+{
+"s": "033780.KS",
+"ko": [
+"케이티앤지",
+"kt&g"
+],
+"en": "KT&G",
+"type": "EQUITY",
+"sector": "Consumer Defensive"
+},
+{
+"s": "017670.KS",
+"ko": [
+"sk텔레콤",
+"skt"
+],
+"en": "SK Telecom",
+"type": "EQUITY",
+"sector": "Communication Services"
+},
+{
+"s": "030200.KS",
+"ko": [
+"kt"
+],
+"en": "KT",
+"type": "EQUITY",
+"sector": "Communication Services"
+},
+{
+"s": "032640.KS",
+"ko": [
+"lg유플러스",
+"엘지유플러스"
+],
+"en": "LG Uplus",
+"type": "EQUITY",
+"sector": "Communication Services"
+},
+{
+"s": "012330.KS",
+"ko": [
+"현대모비스"
+],
+"en": "Hyundai Mobis",
+"type": "EQUITY",
+"sector": "Consumer Cyclical"
+},
+{
+"s": "011200.KS",
+"ko": [
+"hmm",
+"에이치엠엠"
+],
+"en": "HMM",
+"type": "EQUITY",
+"sector": "Industrials"
+},
+{
+"s": "034020.KS",
+"ko": [
+"두산에너빌리티"
+],
+"en": "Doosan Enerbility",
+"type": "EQUITY",
+"sector": "Industrials"
+},
+{
+"s": "010140.KS",
+"ko": [
+"삼성중공업"
+],
+"en": "Samsung Heavy Industries",
+"type": "EQUITY",
+"sector": "Industrials"
+},
+{
+"s": "009540.KS",
+"ko": [
+"hd한국조선해양"
+],
+"en": "HD Korea Shipbuilding",
+"type": "EQUITY",
+"sector": "Industrials"
+},
+{
+"s": "042660.KS",
+"ko": [
+"한화오션"
+],
+"en": "Hanwha Ocean",
+"type": "EQUITY",
+"sector": "Industrials"
+},
+{
+"s": "329180.KS",
+"ko": [
+"hd현대중공업"
+],
+"en": "HD Hyundai Heavy",
+"type": "EQUITY",
+"sector": "Industrials"
+},
+{
+"s": "267260.KS",
+"ko": [
+"hd현대일렉트릭"
+],
+"en": "HD Hyundai Electric",
+"type": "EQUITY",
+"sector": "Industrials"
+},
+{
+"s": "010130.KS",
+"ko": [
+"고려아연"
+],
+"en": "Korea Zinc",
+"type": "EQUITY",
+"sector": "Basic Materials"
+},
+{
+"s": "051900.KS",
+"ko": [
+"lg생활건강",
+"엘지생활건강"
+],
+"en": "LG H&H",
+"type": "EQUITY",
+"sector": "Consumer Defensive"
+},
+{
+"s": "090430.KS",
+"ko": [
+"아모레퍼시픽"
+],
+"en": "Amorepacific",
+"type": "EQUITY",
+"sector": "Consumer Defensive"
+},
+{
+"s": "097950.KS",
+"ko": [
+"cj제일제당"
+],
+"en": "CJ CheilJedang",
+"type": "EQUITY",
+"sector": "Consumer Defensive"
+},
+{
+"s": "003670.KS",
+"ko": [
+"포스코퓨처엠"
+],
+"en": "POSCO Future M",
+"type": "EQUITY",
+"sector": "Industrials"
+},
+{
+"s": "005490.KS",
+"ko": [
+"posco홀딩스",
+"포스코"
+],
+"en": "POSCO Holdings",
+"type": "EQUITY",
+"sector": "Basic Materials"
+},
+{
+"s": "011070.KS",
+"ko": [
+"lg이노텍",
+"엘지이노텍"
+],
+"en": "LG Innotek",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "018260.KS",
+"ko": [
+"삼성에스디에스",
+"삼성sds"
+],
+"en": "Samsung SDS",
+"type": "EQUITY",
+"sector": "Technology"
+},
+{
+"s": "036570.KS",
+"ko": [
+"엔씨소프트",
+"ncsoft"
+],
+"en": "NCSoft",
+"type": "EQUITY",
+"sector": "Communication Services"
+},
+{
+"s": "259960.KS",
+"ko": [
+"크래프톤"
+],
+"en": "Krafton",
+"type": "EQUITY",
+"sector": "Communication Services"
+},
+{
+"s": "251270.KS",
+"ko": [
+"넷마블"
+],
+"en": "Netmarble",
+"type": "EQUITY",
+"sector": "Communication Services"
+},
+{
+"s": "302440.KS",
+"ko": [
+"sk바이오사이언스"
+],
+"en": "SK Bioscience",
+"type": "EQUITY",
+"sector": "Healthcare"
+},
+{
+"s": "326030.KS",
+"ko": [
+"sk바이오팜"
+],
+"en": "SK Biopharmaceuticals",
+"type": "EQUITY",
+"sector": "Healthcare"
+},
+{
+"s": "000100.KS",
+"ko": [
+"유한양행"
+],
+"en": "Yuhan",
+"type": "EQUITY",
+"sector": "Healthcare"
+},
+{
+"s": "128940.KS",
+"ko": [
+"한미약품"
+],
+"en": "Hanmi Pharm",
+"type": "EQUITY",
+"sector": "Healthcare"
+},
+{
+"s": "069500.KS",
+"ko": [
+"kodex200",
+"코덱스200"
+],
+"en": "KODEX 200",
+"type": "ETF",
+"sector": "Index / ETF"
+},
+{
+"s": "122630.KS",
+"ko": [
+"kodex레버리지"
+],
+"en": "KODEX Leverage",
+"type": "ETF",
+"sector": "Index / ETF"
+},
+{
+"s": "233740.KS",
+"ko": [
+"kodex코스닥150레버리지"
+],
+"en": "KODEX KOSDAQ150 Leverage",
+"type": "ETF",
+"sector": "Index / ETF"
+},
+{
+"s": "360750.KS",
+"ko": [
+"tiger미국s&p500"
+],
+"en": "TIGER US S&P500",
+"type": "ETF",
+"sector": "Index / ETF"
+},
+{
+"s": "133690.KS",
+"ko": [
+"tiger미국나스닥100"
+],
+"en": "TIGER US NASDAQ100",
+"type": "ETF",
+"sector": "Index / ETF"
+},
+{
+"s": "379800.KS",
+"ko": [
+"kodex미국s&p500tr"
+],
+"en": "KODEX US S&P500 TR",
+"type": "ETF",
+"sector": "Index / ETF"
+},
+{
+"s": "BTC-USD",
+"ko": [
+"비트코인",
+"비트",
+"btc"
+],
+"en": "Bitcoin",
+"type": "CRYPTOCURRENCY",
+"sector": "Crypto"
+},
+{
+"s": "ETH-USD",
+"ko": [
+"이더리움",
+"이더",
+"eth"
+],
+"en": "Ethereum",
+"type": "CRYPTOCURRENCY",
+"sector": "Crypto"
+},
+{
+"s": "SOL-USD",
+"ko": [
+"솔라나",
+"sol"
+],
+"en": "Solana",
+"type": "CRYPTOCURRENCY",
+"sector": "Crypto"
+},
+{
+"s": "XRP-USD",
+"ko": [
+"리플",
+"엑스알피",
+"xrp"
+],
+"en": "XRP",
+"type": "CRYPTOCURRENCY",
+"sector": "Crypto"
+},
+{
+"s": "DOGE-USD",
+"ko": [
+"도지코인",
+"도지",
+"doge"
+],
+"en": "Dogecoin",
+"type": "CRYPTOCURRENCY",
+"sector": "Crypto"
+},
+{
+"s": "ADA-USD",
+"ko": [
+"에이다",
+"카르다노",
+"ada"
+],
+"en": "Cardano",
+"type": "CRYPTOCURRENCY",
+"sector": "Crypto"
+},
+{
+"s": "AVAX-USD",
+"ko": [
+"아발란체",
+"avax"
+],
+"en": "Avalanche",
+"type": "CRYPTOCURRENCY",
+"sector": "Crypto"
+},
+{
+"s": "LINK-USD",
+"ko": [
+"체인링크",
+"링크",
+"link"
+],
+"en": "Chainlink",
+"type": "CRYPTOCURRENCY",
+"sector": "Crypto"
+},
+{
+"s": "DOT-USD",
+"ko": [
+"폴카닷",
+"닷",
+"dot"
+],
+"en": "Polkadot",
+"type": "CRYPTOCURRENCY",
+"sector": "Crypto"
+},
+{
+"s": "LTC-USD",
+"ko": [
+"라이트코인",
+"ltc"
+],
+"en": "Litecoin",
+"type": "CRYPTOCURRENCY",
+"sector": "Crypto"
+},
+{
+"s": "BCH-USD",
+"ko": [
+"비트코인캐시",
+"bch"
+],
+"en": "Bitcoin Cash",
+"type": "CRYPTOCURRENCY",
+"sector": "Crypto"
+},
+{
+"s": "XLM-USD",
+"ko": [
+"스텔라",
+"스텔라루멘",
+"xlm"
+],
+"en": "Stellar",
+"type": "CRYPTOCURRENCY",
+"sector": "Crypto"
+},
+{
+"s": "TON11419-USD",
+"ko": [
+"톤코인",
+"톤",
+"ton"
+],
+"en": "Toncoin",
+"type": "CRYPTOCURRENCY",
+"sector": "Crypto"
+},
+{
+"s": "SUI20947-USD",
+"ko": [
+"수이",
+"sui"
+],
+"en": "Sui",
+"type": "CRYPTOCURRENCY",
+"sector": "Crypto"
+},
+{
+"s": "NEAR-USD",
+"ko": [
+"니어프로토콜",
+"니어",
+"near"
+],
+"en": "NEAR Protocol",
+"type": "CRYPTOCURRENCY",
+"sector": "Crypto"
+},
+{
+"s": "APT21794-USD",
+"ko": [
+"앱토스",
+"앱트",
+"apt"
+],
+"en": "Aptos",
+"type": "CRYPTOCURRENCY",
+"sector": "Crypto"
+},
+{
+"s": "ARB11841-USD",
+"ko": [
+"아비트럼",
+"arb"
+],
+"en": "Arbitrum",
+"type": "CRYPTOCURRENCY",
+"sector": "Crypto"
+},
+{
+"s": "ATOM-USD",
+"ko": [
+"코스모스",
+"atom"
+],
+"en": "Cosmos",
+"type": "CRYPTOCURRENCY",
+"sector": "Crypto"
+},
+{
+"s": "FIL-USD",
+"ko": [
+"파일코인",
+"fil"
+],
+"en": "Filecoin",
+"type": "CRYPTOCURRENCY",
+"sector": "Crypto"
+},
+{
+"s": "BNB-USD",
+"ko": [
+"바이낸스코인",
+"bnb"
+],
+"en": "BNB",
+"type": "CRYPTOCURRENCY",
+"sector": "Crypto"
+}
+]

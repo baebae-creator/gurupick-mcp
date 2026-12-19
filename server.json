@@ -1,0 +1,103 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.baebae-creator/gurupick-mcp",
+  "title": "GuruPick — SEC 13F, Form 4, 13D & Macro Research",
+  "description": "SEC 13F guru portfolios, Form 4 insider trades, 13D activists and macro research for AI agents.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/baebae-creator/gurupick-mcp",
+    "source": "github",
+    "id": "1503216615"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "gurupick-mcp",
+      "version": "1.0.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "GURUPICK_DATA_SOURCE",
+          "description": "Data source mode. auto (default): local dir -> fresh cache -> GitHub raw download -> stale cache -> bundled snapshot. live: always try GitHub raw first. bundled: packaged snapshot only (no network). local: only GURUPICK_DATA_DIR.",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "auto",
+          "choices": ["auto", "live", "bundled", "local"],
+          "placeholder": "auto"
+        },
+        {
+          "name": "GURUPICK_OFFLINE",
+          "description": "Set to 1 to disable all network access (cache and bundled snapshot only).",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "0",
+          "choices": ["0", "1"],
+          "placeholder": "0"
+        },
+        {
+          "name": "GURUPICK_DATA_DIR",
+          "description": "Path to a local clone's app/src/data folder. Used first in auto mode.",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "filepath",
+          "placeholder": "/path/to/Guru/app/src/data"
+        },
+        {
+          "name": "GURUPICK_CACHE_DIR",
+          "description": "Download cache folder for live data. Default ~/.cache/gurupick-mcp.",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "filepath",
+          "placeholder": "~/.cache/gurupick-mcp"
+        },
+        {
+          "name": "GURUPICK_CACHE_TTL",
+          "description": "Cache freshness in seconds. Default 21600 (6 hours); 0 re-downloads every time.",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "21600",
+          "placeholder": "21600"
+        },
+        {
+          "name": "GURUPICK_RAW_BASE_URL",
+          "description": "Base URL for live data downloads (baebae-creator/Guru app/src/data on GitHub raw by default).",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "https://raw.githubusercontent.com/baebae-creator/Guru/main/app/src/data"
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "license": "MIT",
+      "openSource": true,
+      "language": "python",
+      "categories": [
+        "finance",
+        "research",
+        "data"
+      ],
+      "tags": [
+        "sec",
+        "edgar",
+        "13f",
+        "form-4",
+        "insider-trading",
+        "activist-investors",
+        "13d",
+        "13g",
+        "hedge-fund",
+        "guru-portfolio",
+        "stock-research",
+        "macro",
+        "smart-money",
+        "mcp-server"
+      ]
+    }
+  }
+}

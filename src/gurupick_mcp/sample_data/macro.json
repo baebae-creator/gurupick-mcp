@@ -1,0 +1,85 @@
+{
+ "updatedAt": "2026-12-18T18:28:56+09:00",
+ "fedFunds": {
+  "lower": 4.0,
+  "upper": 4.25,
+  "effectiveDate": "2026-12-10",
+  "asOfDate": "2026-12-17",
+  "source": "FRED DFEDTARU/DFEDTARL (FOMC target range)",
+  "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+ },
+ "cpi": {
+  "yoyPct": 3.73,
+  "momPct": -0.08,
+  "period": "2026-11",
+  "index": 337.196,
+  "baseIndex": 325.063,
+  "source": "FRED CPIAUCSL (BLS CPI-U, seasonally adjusted)",
+  "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
+ },
+ "treasury2y": {
+  "yieldPct": 4.71,
+  "prevYieldPct": 4.67,
+  "changeBp": 4.0,
+  "date": "2026-12-16",
+  "source": "FRED DGS2",
+  "url": "https://fred.stlouisfed.org/series/DGS2"
+ },
+ "fomc": [
+  {
+   "start": "2027-01-26",
+   "end": "2027-01-27",
+   "label": "Jan 26–27, 2027",
+   "sep": false
+  },
+  {
+   "start": "2027-03-16",
+   "end": "2027-03-17",
+   "label": "Mar 16–17, 2027",
+   "sep": true
+  },
+  {
+   "start": "2027-04-27",
+   "end": "2027-04-28",
+   "label": "Apr 27–28, 2027",
+   "sep": false
+  },
+  {
+   "start": "2027-06-08",
+   "end": "2027-06-09",
+   "label": "Jun 8–9, 2027",
+   "sep": true
+  },
+  {
+   "start": "2027-07-27",
+   "end": "2027-07-28",
+   "label": "Jul 27–28, 2027",
+   "sep": false
+  },
+  {
+   "start": "2027-09-14",
+   "end": "2027-09-15",
+   "label": "Sep 14–15, 2027",
+   "sep": true
+  },
+  {
+   "start": "2027-10-26",
+   "end": "2027-10-27",
+   "label": "Oct 26–27, 2027",
+   "sep": false
+  },
+  {
+   "start": "2027-11-16",
+   "end": "2027-11-17",
+   "label": "Nov 16–17, 2027",
+   "sep": true
+  }
+ ],
+ "fomcSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+ "sources": {
+  "fedFunds": "https://fred.stlouisfed.org/series/DFEDTARU",
+  "cpi": "https://fred.stlouisfed.org/series/CPIAUCSL",
+  "treasury2y": "https://fred.stlouisfed.org/series/DGS2",
+  "fomc": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+ }
+}
